@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "merged_cleanup",
+  "project_id": "3221a025-204b-4979-ba7c-caa91d92e294"
+}
